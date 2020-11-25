@@ -1,5 +1,4 @@
-Welcome to the springcloud-playgroud wiki!
-
+please install [chrome plugin](https://chrome.google.com/webstore/detail/github-%2B-mermaid/goiiopgdnkogdbjmncgedmgpoajilohe/related?hl=en) to view mermaid diagram firstly.
 ```mermaid
 sequenceDiagram
 
