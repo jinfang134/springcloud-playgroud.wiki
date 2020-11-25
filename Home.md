@@ -4,7 +4,7 @@ Welcome to the springcloud-playgroud wiki!
 sequenceDiagram
 
     Onboarding ->> Notification : sendMail(templateId,talentId,jobId,peId)
-    rect rgba(0, 0, 255, .1)
+    
         Notification ->> Talent : getTalent()
         Talent -->> Notification: return
         Notification ->> Onboarding　: getTemplateInfo()
@@ -17,6 +17,6 @@ sequenceDiagram
         Notification ->> Notification: fillSubjectAndBody()
         Notification ->> AWS SES: sendMail(mail)
         AWS SES -->> Notification: return 
-    end
+   
     Notification -->> Onboarding: return
 ```
